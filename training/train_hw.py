@@ -13,7 +13,9 @@ train2.export(model, "my_pc_tiny.bin")
 
 test_questions = [
     my_data.PAIRS[0][0],          # exact seen question
+    my_data.PAIRS[4][0],           # exact seen question
     "Define machine learning?",    # paraphrased question not in PAIRS
+    "What is the use of Artificial intelligence?",
     "Capital of Mars?",           # out-of-distribution question
 ]
 for q, a in train2.answer_many(model, test_questions).items():
